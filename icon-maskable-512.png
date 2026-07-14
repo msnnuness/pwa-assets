@@ -1,0 +1,40 @@
+{
+  "name": "JOGOFACIL - Cassino e Apostas",
+  "short_name": "JOGOFACIL",
+  "description": "Plataforma de cassino e apostas esportivas",
+  "id": "https://jogofacil.net.br/",
+  "start_url": "https://jogofacil.net.br/?utm_source=pwa&utm_medium=app_instalado",
+  "scope": "https://jogofacil.net.br/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0f0f",
+  "theme_color": "#0f0f0f",
+  "lang": "pt-BR",
+  "categories": ["entertainment", "sports"],
+  "icons": [
+    {
+      "src": "https://SEU-APP.onrender.com/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://SEU-APP.onrender.com/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://SEU-APP.onrender.com/icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "https://SEU-APP.onrender.com/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

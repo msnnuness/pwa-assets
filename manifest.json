@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: jogofacil-pwa-assets
+    runtime: static
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: Access-Control-Allow-Origin
+        value: "*"
+      - path: /manifest.json
+        name: Content-Type
+        value: application/manifest+json
